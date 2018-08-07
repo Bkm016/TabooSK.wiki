@@ -6,4 +6,16 @@
 + 插件命令
 + 基本语法
   + Effect
+    + Entity
+    + Chest
+    + Scoreboard
+    + JavaScript
+    + Configuration
+    + Other
   + Expression
+    + Date
+    + Chest
+    + JavaScript
+    + Configuration
+    + Programming
+    + Other
