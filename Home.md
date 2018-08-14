@@ -11,6 +11,7 @@
     + Scoreboard
     + JavaScript
     + Configuration
+    + Schedule
     + Other
   + Expression
     + Date
@@ -19,3 +20,5 @@
     + Configuration
     + Programming
     + Other
+  + Condition
+    + Programming
